@@ -1,0 +1,4 @@
+Method,RMSE,Complexity,InterpretabilityScore,GMO_like,LastTrainRMSE,LastTestRMSE
+"KAN (your formula, octet)",1.1005509983639876,10,4,False,5.4037024344425186e-06,9.99499874937461e-07
+PySR raw (octet),3.181980530584612,5,3,False,,
+PySR guided (octet),0.7452149904912777,9,3,False,,

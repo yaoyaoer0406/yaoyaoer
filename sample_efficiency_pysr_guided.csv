@@ -1,0 +1,4 @@
+n_train,n_trials,gmo_like_success_rate,mean_fullset_rmse,mean_complexity
+2,6,0.0,165.29546979533248,2.1666666666666665
+3,4,0.0,107.74999407228496,5.0
+4,1,0.0,0.7452149904912777,9.0
